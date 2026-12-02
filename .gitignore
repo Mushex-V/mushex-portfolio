@@ -1,0 +1,8 @@
+.idea/
+.vs-code/
+
+.DS_Store
+Thumbs.db
+
+node_modules/
+.sass-cache/
