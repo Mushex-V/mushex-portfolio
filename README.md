@@ -11,7 +11,7 @@ Minimalist single-page developer portfolio with **Dark / Light** theme toggle an
 
 ## Featured Projects
 
-- **Task Tracker** - Live: [task-tacker-mv.netlify.app](https://task-tracker-mv.netlify.app) · Repo: [Mushex-V/task-tracker](https://github.com/Mushex-V/task-tracker)
+- **Task Tracker** - Live: [task-tracker-mv.netlify.app](https://task-tracker-mv.netlify.app) · Repo: [Mushex-V/task-tracker](https://github.com/Mushex-V/task-tracker)
 - **Service Cost Calculator** - Live: [service-cost-calculator-m.netlify.app](https://service-cost-calculator-m.netlify.app) · Repo: [Mushex-V/service-cost-calculator](https://github.com/Mushex-V/service-cost-calculator)
 - **UI/UX Concepts** - [behance.net/Mushex_Vardanyan](https://www.behance.net/Mushex_Vardanyan)
 

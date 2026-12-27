@@ -1,13 +1,225 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mushex Vardanyan - Frontend Developer</title>
+    <meta name="description" content="Frontend Developer portfolio: HTML5, SCSS, JavaScript, responsive layout, and UI/UX">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css" />
 </head>
 <body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">Mushex<span>.V</span></a>
 
+            <nav id="nav-menu" class="nav" aria-label="Primary Navigation">
+                <a href="#projects" class="nav__link" data-i18n="nav.projects">Projects</a>
+                <a href="#skills" class="nav__link" data-i18n="nav.skills">Skills</a>
+                <a href="#about" class="nav__link" data-i18n="nav.about">About</a>
+                <a href="#contacts" class="nav__link" data-i18n="nav.contacts">Contacts</a>
+            </nav>
+
+            <div class="controls">
+                <button id="lang-toggle" class="btn-control" type="button" aria-label="Switch language">RU</button>
+                <button id="theme-toggle" class="btn-control" type="button" aria-label="Switch theme">Light</button>
+                <button id="burger-toggle" class="btn-control burger" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <p class="hero__eyebrow mono" data-i18n="hero.role">Junior Frontend Developer &amp; UI</p>
+                <h1 class="hero__title" data-i18n="hero.name">Mushex Vardanyan</h1>
+                <p class="hero__subtitle" data-i18n="hero.desc">
+                    I build fast, responsive, and structured web interfaces using HTML5, SCSS, and JavaScript. I translate design mockups into clean code with strong attention to grid, typography and logic.
+                </p>
+                <div class="hero__actions">
+                    <a href="#projects" class="btn btn--primary" data-i18n="hero.ctaProjects">View Projects</a>
+                    <a href="https://t.me/Mushex_V" target="_blank" rel="noopener noreferrer" class="btn btn--outline" data-i18n="hero.ctaContact">Message on Telegram</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section__head">
+                    <h2 class="section__title" data-i18n="projects.title">Projects</h2>
+                    <span class="section__meta mono">01 - 03</span>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="card">
+                        <div class="card__top">
+                            <span class="card__tag mono">Web App</span>
+                            <div class="card__links">
+                                <a href="https://task-tracker-mv.netlify.app" target="_blank" rel="noopener noreferrer" class="card__link mono">Live Demo ↗</a>
+                                <a href="https://github.com/Mushex-V/task-tracker" target="_blank" rel="noopener noreferrer" class="card__link mono">GitHub ↗</a>
+                            </div>
+                        </div>
+                        <h3 class="card__title">Task Tracker</h3>
+                        <p class="card__text" data-i18n="projects.p1.desc">
+                            Interactive task management web app featuring task creation, editing, status filtering, and deletion. Application state persists in the browser via localStorage without page reloads.
+                        </p>
+                        <ul class="tags">
+                            <li class="tag mono">HTML5</li>
+                            <li class="tag mono">SCSS</li>
+                            <li class="tag mono">JavaScript (ES6+)</li>
+                            <li class="tag mono">LocalStorage</li>
+                            <li class="tag mono">Netlify</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <div class="card__top">
+                            <span class="card__tag mono">Interactive Tool</span>
+                            <div class="card__links">
+                                <a href="https://service-cost-calculator-m.netlify.app" target="_blank" rel="noopener noreferrer" class="card__link mono">Live Demo ↗</a>
+                                <a href="https://github.com/Mushex-V/service-cost-calculator" target="_blank" rel="noopener noreferrer" class="card__link mono">GitHub ↗</a>
+                            </div>
+                        </div>
+                        <h3 class="card__title">Service Cost Calculator</h3>
+                        <p class="card__text" data-i18n="projects.p2.desc">
+                            Interactive calculator for instant service budget estimation based on selected parameters and options. Built with input validation, real-time recalculation, and modular SCSS architecture.
+                        </p>
+                        <ul class="tags">
+                            <li class="tag mono">HTML5</li>
+                            <li class="tag mono">SCSS</li>
+                            <li class="tag mono">Vanilla JS</li>
+                            <li class="tag mono">DOM</li>
+                            <li class="tag mono">Git</li>
+                        </ul>
+                    </article>
+
+                    <article class="card card--wide">
+                        <div class="card__top">
+                            <span class="card__tag mono">UI/UX &amp; Graphic Design</span>
+                            <div class="card__links">
+                                <a href="https://www.behance.net/Mushex_Vardanyan" target="_blank" rel="noopener noreferrer" class="card__link mono">Behance ↗</a>
+                            </div>
+                        </div>
+                        <h3 class="card__title" data-i18n="projects.p3.title">UI/UX Concepts: Ninebot S &amp; WM</h3>
+                        <p class="card__text" data-i18n="projects.p3.desc">
+                            Minimalist responsive interface and visual identity concepts crafted in Figma. Solid understanding of layout grids enables accurate mockup-to-code implementation.
+                        </p>
+                        <ul class="tags">
+                            <li class="tag mono">Figma</li>
+                            <li class="tag mono">Responsive Grid</li>
+                            <li class="tag mono">Typography</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section__head">
+                    <h2 class="section__title" data-i18n="skills.title">Skills &amp; Stack</h2>
+                    <span class="section__meta mono">Stack</span>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-box">
+                        <h3 class="skill-box__title mono">FrontEnd</h3>
+                        <ul class="skill-list">
+                            <li>HTML5 (Semantic, SEO-friendly)</li>
+                            <li>CSS3 / SCSS (BEM, Flexbox, Grid)</li>
+                            <li data-i18n="skills.responsive">Responsive &amp; cross-browser layout</li>
+                            <li>JavaScript (ES6+, DOM, Events, LocalStorage)</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-box">
+                        <h3 class="skill-box__title mono" data-i18n="skills.toolsTitle">Tools</h3>
+                        <ul class="skill-list">
+                            <li>Git &amp; GitHub (SSH, branching)</li>
+                            <li>JetBrains WebStorm</li>
+                            <li>Netlify (CI/CD deploy)</li>
+                            <li>Chrome DevTools</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-box">
+                        <h3 class="skill-box__title mono" data-i18n="skills.designTitle">Design</h3>
+                        <ul class="skill-list">
+                            <li>Figma (Auto Layout, components)</li>
+                            <li>CorelDRAW (vector, grids)</li>
+                            <li data-i18n="skills.designDetail">Pixel-accurate mockup implementation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section__head">
+                    <h2 class="section__title" data-i18n="about.title">About</h2>
+                    <span class="section__meta mono">Profile</span>
+                </div>
+
+                <div class="about-box">
+                    <p data-i18n="about.p1">
+                        Focused on Frontend development and UI engineering. My physics and mathematics background helps structure application logic and write clean, predictable, maintainable code.
+                    </p>
+                    <p data-i18n="about.p2">
+                        Open to responsive layout tasks, interactive web components, internships, and remote Junior Frontend developer roles. Reliable with deadlines and focused on delivery.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacts" class="section">
+            <div class="container">
+                <div class="section__head">
+                    <h2 class="section__title" data-i18n="contacts.title">Contacts</h2>
+                    <span class="section__meta mono">Get in touch</span>
+                </div>
+
+                <div class="contacts-grid">
+                    <a href="https://t.me/Mushex_V" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <span class="contact-card__label mono">Telegram</span>
+                        <span class="contact-card__value">@Mushex_V ↗</span>
+                    </a>
+
+                    <a href="https://github.com/Mushex-V" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <span class="contact-card__label mono">GitHub</span>
+                        <span class="contact-card__value">github.com/Mushex-V ↗</span>
+                    </a>
+
+                    <div class="contact-card contact-card--copy">
+                        <div>
+                            <span class="contact-card__label mono">Email</span>
+                            <a href="mailto:mushexv0@gmail.com" class="contact-card__value">mushexv0@gmail.com</a>
+                        </div>
+                        <button id="copy-email" class="btn-copy mono" type="button" data-email="mushexv0@gmail.com" data-i18n="contacts.copy">Copy</button>
+                    </div>
+
+                    <a href="tel:+37494535717" class="contact-card">
+                        <span class="contact-card__label mono" data-i18n="contacts.phoneLabel">Phone</span>
+                        <span class="contact-card__value">+374 94 535717</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <span class="mono">© 2026 Mushex Vardanyan</span>
+            <span class="mono" data-i18n="footer.location">Yerevan, Armenia</span>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
 </body>
 </html>
