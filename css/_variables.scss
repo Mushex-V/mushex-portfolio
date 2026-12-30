@@ -1,0 +1,28 @@
+:root,
+[data-theme="dark"] {
+    --bg: #0b0d10;
+    --surface: #12161c;
+    --surface-elevated: #171c24;
+    --text: #eef2f6;
+    --muted: #9aa5b4;
+    --border: rgba(238, 242, 246, 0.12);
+    --accent: #5b8cff;
+    --accent-contrast: #ffffff;
+}
+
+[data-theme="light"] {
+    --bg: #f6f8fa;
+    --surface: #ffffff;
+    --surface-elevated: #eef2f6;
+    --text: #11161d;
+    --muted: #526071;
+    --border: rgba(17, 22, 29, 0.12);
+    --accent: #2f6fed;
+    --accent-contrast: #ffffff;
+}
+
+$font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+$font-mono: "JetBrains Mono", monospace;
+$container-max: 1080px;
+$radius: 12px;
+$bp-mobile: 768px;
